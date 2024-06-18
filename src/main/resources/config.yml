@@ -1,0 +1,7 @@
+# max number a spawner can drop (set to 0 for unlimited uses)
+max_spawner_drops:
+  max_drops: 5
+
+#the chance of a spawner dropping (0-1000, 0 = 0%, 10 = 1% and 500 = 50%)
+spawner_drop_chance:
+  chance: 50
